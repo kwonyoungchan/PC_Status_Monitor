@@ -1,0 +1,10 @@
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.csproj.AssemblyReference.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.Properties.Resources.resources
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.csproj.GenerateResource.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.csproj.CoreCompileInputs.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\bin\x64\Debug\PC_StatusMonitor.exe.config
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\bin\x64\Debug\PC_StatusMonitor.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\bin\x64\Debug\PC_StatusMonitor.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Status_Monitor\PC_Status_Monitor\PC_StatusMonitor\obj\x64\Debug\PC_StatusMonitor.exe.config
